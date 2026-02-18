@@ -1,0 +1,47 @@
+/*Question 1:
+Explain how CSS differs from HTML in the context of web development.
+Answer: HTML is for building the structure of a webpage. CSS is used for
+styling the webpage in terms of color, layout, and aesthetics.
+It is like the idea the HTML is the box and CSS is the wrapping paper.
+
+Question 2:
+List the methods of including CSS in an HTML document and breifly describe each.
+Answer: There are three methods.
+1. Inline: The CSS is written in the HTML document by using the style attribute.
+Not recommended for anything large scale
+2. Embedded: The CSS is included in the HEAD of the document using the STYLE tag.
+It's useful if you want to apply to only one page.
+3. External (The Poetically Corect Method): You have a completely seperate document that
+is specifically for handling the CSS elements. Then you link that document to the HTML document
+and everyone has a good time. Best way for larger projects
+
+
+Question 3: Describe the anatomy of a CSS rule
+Answer: They consist of a selector and a declaration. The selector is for specifying 
+what html elements you want to affect and the declaration is for specifying how.
+Include braces {} and semi-colons ; to separate the different declarations.
+
+Question 4: When might you want to use RGBA instead of RGB?
+Answer: When you want to have any semblence of control over the opacity.
+
+Question 5: How do HEX color values differ from RGB?
+Answer: RGB uses three values for color control. HEX uses six.
+
+Question 6: Why might a developer prefer to use HSL over other color formats?
+Answer: Some people like more control over the specific hue, saturation, and lightness of a color. HSL gives you that control.
+
+Question 7: What are the primary text properties used in CSS to modify the
+appearance of layout of text?
+Answer: color, font-family, font-size, font-weight, line-height, text-align, text-decoration, text-transform, letter-spacing, word-spacing, and text-indent.
+
+Question 8: In what scenarios would it be beneficial to use vh or vw as a unit for font sieze?
+Answer: When you want the font size to be responsive to the viewport size. Good for mobile
+
+Question 9: What is the difference between em and rem units?
+Answer: em is relative to the parent element's font size.
+rem is relative to the root element's font size.
+
+Question 10: If multiple font families are listed in the font-family property,
+how does the browser determine which font to use?
+Answer: It really doesn't. All the browswer does is check if the first one is available. If it is, it uses that one. If not, it checks the next one and so on until it finds one that is available. If none of them are available, it will use the default font.
+If not then it tries the second and then the third and so on.
